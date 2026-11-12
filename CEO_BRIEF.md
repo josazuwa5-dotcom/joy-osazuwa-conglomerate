@@ -12,38 +12,35 @@
 - Gideon Ojala — gideonoajala@gmail.com
 - Joseph Osazuwa — josephosazuwa@gmail.com
 
-## C-suite candidates
-- Joel Osazuwa — strong candidate for COO / Group Operations Executive
-- Pearl Osazuwa — strong candidate for CFO / Chief Strategy Officer
-- Praiselove — strong candidate for Chief Brand & Growth Officer
-- Gideon Ojala — strong candidate for Chief Risk, Compliance & Partnerships Officer
-- Joseph Osazuwa — strong candidate for Chief Projects, Infrastructure & Execution Officer
+## C-suite role preferences
+No preferences have been received yet. Each member is invited to choose a role area that fits their strengths and share relevant experience. Suggested role areas include operations, finance, strategy, brand and growth, risk/compliance/partnerships, and projects/infrastructure/execution. These are options, not assignments.
 
 ## Current status and achievements
-- The group has been reframed as a multi-sector ecosystem, not a loose collection of businesses.
+- The concept has been framed as a multi-sector ecosystem, not a loose collection of disconnected business ideas.
 - Core business loops were modeled based on examples from logistics, healthcare, agriculture, aviation, media, and clean-energy systems.
-- The operating principle is now clear: shared capital, shared demand, and mutually reinforcing companies.
-- The team has agreed that the portfolio should keep revenue circulating within the network before it leaks to outside vendors.
-- Leadership positions are being structured around capability and fit, with the CEO retaining final authority.
+- A working principle has been proposed: shared capital, shared demand, and mutually reinforcing companies.
+- A proposed direction is to keep revenue circulating within the network and develop mutually reinforcing business units; stakeholder confirmation is pending.
+- C-suite members are invited to share role preferences. No preferences or appointments have been confirmed.
 
-## Decisions already reached
-1. The conglomerate will operate as an integrated ecosystem.
-2. Priorities will emphasize capital retention and cross-business support.
-3. Business clusters will be built around complementary industries and recurring customer loops.
-4. The C-suite will not be fixed by default; title assignments will follow fit and strengths.
-5. CEO direction remains the final strategic control point for major decisions.
+## Current proposals (not stakeholder decisions)
+1. Structure the concept as an integrated ecosystem rather than unrelated businesses.
+2. Explore capital retention and cross-business support as potential priorities.
+3. Focus on complementary industries and recurring customer loops.
+4. Let C-suite members indicate role preferences based on their strengths; the CEO makes final assignments.
+
+No stakeholder decisions or role preferences have been received yet.
 
 ## Immediate next steps
-1. Confirm the priority direction: profit capture, ecosystem-value expansion, or balanced growth.
-2. Allow each C-suite member to select or confirm the role that best matches their strengths.
-3. Map the first cluster of companies and interlocking revenue loops.
-4. Draft the operating model, inter-company agreements, and leadership governance.
-5. Launch a pilot business cluster and test the circulation model in real operation.
+1. CEO to choose the initial priority: profit capture, ecosystem value, or balanced growth.
+2. CEO to identify the first business cluster to explore.
+3. Each C-suite member to submit a preferred role area and relevant strengths.
+4. Map the chosen cluster's companies and potential revenue loops.
+5. After direction is confirmed, develop the operating model and assess an appropriate pilot.
 
 ## Suggested message to the CEO
 Dear Joy,
 
-We have completed the first strategic frame for the conglomerate. We are now structuring the venture as a multi-sector ecosystem with shared revenue loops, shared demand, and strategic inter-company support. The next step is for you to confirm the primary direction: profit-maximizing expansion, ecosystem-driven value creation, or a balanced approach. The C-suite is prepared to choose titles based on strengths and fit, and we are moving ahead with governance and operating structure while keeping you at the center of final direction and approvals.
+The initial concept, website, CEO brief, and private source repository are ready: https://github.com/josazuwa5-dotcom/joy-osazuwa-conglomerate. The site is not publicly deployed. The proposed model is a multi-sector ecosystem with shared revenue loops and demand. No stakeholder preferences or decisions have been received yet, and no roles are assigned. Please advise whether to prioritize profit capture, ecosystem value, or balanced growth; which business cluster to explore first; and any changes you want to the proposed operating model. C-suite members are invited to send you their preferred role areas and strengths.
 
 Thank you,
 The leadership design team

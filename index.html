@@ -37,7 +37,7 @@
             <div class="eyebrow">Integrated business ecosystem</div>
             <h1>Building a conglomerate around shared value, recurring business loops, and resilient growth.</h1>
             <p>
-              We are creating a portfolio of interconnected companies that trade with one another,
+              The concept is a portfolio of interconnected companies that could trade with one another,
               share demand, and circulate revenue through complementary industries instead of leaking
               capital to disconnected vendors.
             </p>
@@ -65,11 +65,11 @@
 
             <div class="mini-matrix">
               <div>
-                <span>Current direction</span>
-                <strong>Cluster-first expansion</strong>
+                <span>Proposed next step</span>
+                <strong>Choose a first cluster</strong>
               </div>
               <div>
-                <span>Operating principle</span>
+                <span>Proposed principle</span>
                 <strong>Shared capital, shared growth</strong>
               </div>
             </div>
@@ -128,7 +128,7 @@
         <div class="container">
           <div class="section-heading">
             <div class="eyebrow">Leadership</div>
-            <h2>C-suite and role design</h2>
+            <h2>C-suite role preferences</h2>
           </div>
 
           <div class="leadership-board">
@@ -146,7 +146,7 @@
               <div>
                 <p class="label">Leadership candidate</p>
                 <h3>Joel Osazuwa</h3>
-                <span>Strong candidate for COO or Group Operations Executive</span>
+                <span>Role preference not yet received</span>
               </div>
             </div>
 
@@ -155,7 +155,7 @@
               <div>
                 <p class="label">Leadership candidate</p>
                 <h3>Pearl Osazuwa</h3>
-                <span>Strong candidate for CFO or Chief Strategy Officer</span>
+                <span>Role preference not yet received</span>
               </div>
             </div>
 
@@ -164,7 +164,7 @@
               <div>
                 <p class="label">Leadership candidate</p>
                 <h3>Praiselove</h3>
-                <span>Strong candidate for Chief Brand & Growth Officer</span>
+                <span>Role preference not yet received</span>
               </div>
             </div>
 
@@ -173,7 +173,7 @@
               <div>
                 <p class="label">Leadership candidate</p>
                 <h3>Gideon Ojala</h3>
-                <span>Strong candidate for Chief Risk, Compliance & Partnerships Officer</span>
+                <span>Role preference not yet received</span>
               </div>
             </div>
 
@@ -182,17 +182,48 @@
               <div>
                 <p class="label">Leadership candidate</p>
                 <h3>Joseph Osazuwa</h3>
-                <span>Strong candidate for Chief Projects, Infrastructure & Execution Officer</span>
+                <span>Role preference not yet received</span>
               </div>
             </div>
           </div>
 
           <div class="selection-panel">
-            <div>
-              <p class="mini-label">Decision framework</p>
-              <h3>Each executive can self-select the title that best matches their strengths.</h3>
-            </div>
-            <button class="button" id="roleButton" type="button">Assign role preferences</button>
+            <form id="rolePreferenceForm">
+              <p class="mini-label">Share a preference</p>
+              <h3>Choose the role area that best fits your strengths. This is a preference, not an appointment.</h3>
+              <div class="preference-fields">
+                <label>
+                  Your name
+                  <select id="stakeholderName" name="name" required>
+                    <option value="">Select your name</option>
+                    <option>Joel Osazuwa</option>
+                    <option>Pearl Osazuwa</option>
+                    <option>Praiselove</option>
+                    <option>Gideon Ojala</option>
+                    <option>Joseph Osazuwa</option>
+                  </select>
+                </label>
+                <label>
+                  Preferred role area
+                  <select id="rolePreference" name="role" required>
+                    <option value="">Select a role area</option>
+                    <option>Operations</option>
+                    <option>Finance</option>
+                    <option>Strategy</option>
+                    <option>Brand and growth</option>
+                    <option>Risk, compliance, and partnerships</option>
+                    <option>Projects, infrastructure, and execution</option>
+                    <option>Other — explain below</option>
+                  </select>
+                </label>
+                <label>
+                  Strengths or experience to consider
+                  <textarea id="roleStrengths" name="strengths" rows="3" placeholder="Optional"></textarea>
+                </label>
+              </div>
+              <button class="button" type="submit">Prepare email to CEO</button>
+              <p id="rolePreferenceStatus" class="form-status" role="status">Your email app will open with a draft addressed to Joy; review and send it yourself.</p>
+            </form>
           </div>
         </div>
       </section>
@@ -201,15 +232,15 @@
         <div class="container">
           <div class="section-heading">
             <div class="eyebrow">Achievements</div>
-            <h2>What has been achieved and agreed</h2>
+            <h2>What is ready and what needs a decision</h2>
           </div>
 
           <div class="timeline">
             <div class="timeline-item">
               <span class="dot"></span>
               <div>
-                <h3>Strategic direction defined</h3>
-                <p>The conglomerate will operate as an integrated ecosystem rather than a loose collection of unrelated businesses.</p>
+                <h3>Initial concept structured</h3>
+                <p>A multi-sector ecosystem concept has been prepared, with complementary business clusters and shared revenue loops.</p>
               </div>
             </div>
 
@@ -224,16 +255,16 @@
             <div class="timeline-item">
               <span class="dot"></span>
               <div>
-                <h3>Capital retention focus selected</h3>
-                <p>The group is prioritizing internal circulation of revenue, partner-driven demand, and mutually reinforcing operating units.</p>
+                <h3>Capital retention proposed</h3>
+                <p>Internal revenue circulation, partner-driven demand, and mutually reinforcing businesses are proposed priorities awaiting stakeholder and CEO confirmation.</p>
               </div>
             </div>
 
             <div class="timeline-item">
               <span class="dot"></span>
               <div>
-                <h3>Leadership structure proposed</h3>
-                <p>The C-suite will be shaped by strengths and operating fit, with the CEO making final assignments.</p>
+                <h3>Leadership input requested</h3>
+                <p>C-suite members are invited to share their preferred role area and strengths; the CEO will make final assignments.</p>
               </div>
             </div>
           </div>
@@ -251,7 +282,7 @@
             <div class="plan-card">
               <span>01</span>
               <h3>CEO direction</h3>
-              <p>Confirm whether the group should prioritize profit capture, strategic influence, or social-impact expansion.</p>
+              <p>Confirm whether the group should prioritize profit capture, ecosystem value, or balanced growth.</p>
             </div>
             <div class="plan-card">
               <span>02</span>
@@ -285,20 +316,21 @@
               integrated conglomerate built around reciprocal business loops, not a set of isolated companies.
             </p>
             <p>
-              The key decision already agreed is that capital should circulate within the ecosystem: each business
-              supports the next, creates recurring demand, and retains value rather than leaking it to distant vendors.
+              The current proposal is to circulate capital within the ecosystem: each business can support the next,
+              create recurring demand, and retain value. This direction has not yet been confirmed by the stakeholders.
             </p>
             <p>
-              The C-suite members are being given space to choose the titles best aligned with their strengths, while the CEO
-              retains final authority on strategic prioritization and appointment decisions.
+              The C-suite members are invited to share preferred role areas and relevant strengths. No preferences or
+              appointments have been confirmed; the CEO retains final authority on strategic priorities and assignments.
             </p>
           </div>
 
           <div class="email-draft">
             <h3>Draft message to CEO</h3>
             <p>
-              Dear Joy, we have completed the first strategic frame for the conglomerate. We are now structuring the venture as a multi-sector ecosystem with shared revenue loops, shared demand, and strategic inter-company support. The next step is to have you confirm the primary direction: profit-maximizing expansion, ecosystem-driven community value, or a balance of both. The C-suite is prepared to choose titles based on strengths and fit, and we are moving ahead with the operating framework while keeping you at the center of final direction and approvals.
+              Dear Joy, the initial concept, website, and private source repository are ready. The proposed model is a multi-sector ecosystem with shared revenue loops and demand. No stakeholder preferences or decisions have been received yet, and no roles are assigned. Please advise whether to prioritize profit capture, ecosystem value, or balanced growth; which business cluster to explore first; and any changes you want to the proposed operating model. C-suite members can send you their preferred role areas and strengths using the form above.
             </p>
+            <a class="button" id="emailCeoUpdate" href="mailto:joyosazuwa@yahoo.com">Prepare CEO update email</a>
           </div>
         </div>
       </section>
