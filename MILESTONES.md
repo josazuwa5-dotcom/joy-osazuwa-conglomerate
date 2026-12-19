@@ -1,18 +1,21 @@
 # Milestones
 
-Milestones are complete only when their criteria have written evidence. Dates are set by Joy; none are invented.
+Milestones are complete only when their criteria have written evidence. Dates are set by Joy; none are invented. The markdown checklist is a planning register, not a set of GitHub milestone objects.
 
 ## Milestone 0 — Repository accuracy and privacy
-- [ ] Reconciled files reviewed by Joy.
-- [ ] Current public files contain no personal email addresses.
-- [ ] Joy decides whether repository remains public, becomes private, or history is cleaned / replaced.
-- [ ] Local and live repository versions reconciled.
-- [ ] JavaScript, HTML, CSS, mobile and accessibility checks recorded.
-- [ ] Changes reviewed and merged from the reconciliation branch.
-Status: proposed; Muse's bundle reports local checks passed on 2026-12-18, but live GitHub differed.
+- [x] Reconciliation branch created.
+- [x] README, CEO brief, website and strategy documents updated on the branch.
+- [x] Current principal files checked for email-address patterns.
+- [ ] Joy reviews the changes and confirms privacy direction.
+- [ ] Decide whether repository remains public, becomes private, or history is cleaned / replaced.
+- [ ] Complete recorded HTML, JavaScript, mobile, keyboard and screen-reader checks.
+- [ ] Merge the pull request after review.
+Status: branch work committed; PR #4 remains open. Historical Git history has not been rewritten.
 
 ## Milestone 1 — Governance and kickoff
-- [ ] Joy confirms candidate list, geography, target restaurant/type, task leads, spend limit, priority, first cluster and kickoff date/time.
+- [ ] Joy confirms candidate list.
+- [ ] Joy confirms geography, first customer/type, task leads, spending limit, priority and first cluster.
+- [ ] Joy confirms kickoff date/time.
 - [ ] Decisions recorded in CEO_BRIEF.md and PILOT_KICKOFF.md.
 Status: waiting for Joy.
 
