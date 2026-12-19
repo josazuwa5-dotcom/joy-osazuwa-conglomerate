@@ -1,18 +1,30 @@
-# Joy Osazuwa Conglomerate
+# Joy Osazuwa Conglomerate (working title)
 
-A static concept website and CEO decision brief for a multi-sector business ecosystem built around complementary companies, shared demand, and recurring revenue loops.
+Concept-stage portfolio proposal built around complementary businesses, shared demand and potentially recurring revenue loops.
 
-## Contents
-- `index.html` — website landing page
-- `styles.css` — responsive visual design
-- `script.js` — role-preference and CEO direction email drafts
-- `CEO_BRIEF.md` — current progress, proposed role areas, open decisions, and next steps
-- `WORKFLOW.md` — proposed business portfolio, stage-gated workflow, RACI matrix, roadmap, and risks
+**Status:** not a registered corporate structure or operating business. No appointments, titles, spending, purchases, contracts, customers, quotes, revenue or pilot results are confirmed. Joy retains final direction.
 
-## Preview
-Open `index.html` directly in a browser, or serve this directory with any static HTTP server. The site has no build step or external runtime dependencies.
+## Guardrails
+- First commercial validation: one restaurant, one grower quote and one delivery quote before buying anything.
+- A $0 spending limit is acceptable.
+- No purchases, inventory, commitments, contracts, titles or pilot without Joy's explicit approval.
+- Internal revenue circulation and cross-business synergy are hypotheses until measured.
+- Keep unknowns as bracketed questions; do not invent geography, customers, leads, dates, budgets or roles.
+- Do not publish personal contact details.
 
-The role-preference form prepares an email draft to the CEO in the visitor's default email app. It does not send or store submissions. The CEO update button likewise prepares a draft for review; no message is sent automatically.
+## Files
+- index.html — concept landing page
+- styles.css — responsive styling
+- script.js — draft-only preference and decision helpers
+- CEO_BRIEF.md — decision brief
+- WORKFLOW.md — proposed portfolio and stage-gated framework
+- GAME_PLAN.md — reconciled strategy, first validation sequence, KDP opportunity and open decisions
+- PILOT_KICKOFF.md — narrow first test and kickoff questions
+- MILESTONES.md — milestone definitions and evidence criteria
+- ISSUES.md — working issue register
 
-## Project status
-This repository contains a strategic concept and proposed role areas, not a registered corporate structure or confirmed executive appointments. Stakeholder preferences and decisions are pending; the CEO retains final direction and role decisions. The site is not publicly deployed.
+## Preview and checks
+Open index.html directly or serve the folder with a static HTTP server. There is no build step. Run node --check script.js for a JavaScript syntax check. Additional accessibility, mobile and real-device checks remain necessary before public deployment.
+
+## Privacy
+This repository is public. Removing personal contact details from current files does not remove them from prior Git commits or third-party copies. Joy's privacy decision remains outstanding.
