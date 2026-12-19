@@ -8,6 +8,7 @@ A static concept website and CEO decision brief for a multi-sector business ecos
 - `script.js` — role-preference and CEO direction email drafts
 - `CEO_BRIEF.md` — current progress, proposed role areas, open decisions, and next steps
 - `.github/workflows/weekly-check-in.yml` — weekly issue prompt for team and agent check-ins
+- `WORKFLOW.md` — proposed business portfolio, stage-gated workflow, RACI matrix, roadmap, and risks
 
 ## Preview
 Open `index.html` directly in a browser, or serve this directory with any static HTTP server. The site has no build step or external runtime dependencies.
