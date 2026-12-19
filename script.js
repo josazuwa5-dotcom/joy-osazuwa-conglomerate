@@ -16,9 +16,9 @@ if (rolePreferenceForm) {
       'I understand this is a preference for the CEO to consider, not a confirmed appointment.'
     ].join('\n');
 
-    window.location.href = `mailto:joyosazuwa@yahoo.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    window.location.href = `mailto:?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
     document.getElementById('rolePreferenceStatus').textContent =
-      'Draft prepared in your email app. Review it and press Send to share your preference with Joy.';
+      'An email draft has been prepared without a recipient. Add Joy's address privately if you choose to send it.';
   });
 }
 
@@ -29,7 +29,7 @@ if (emailCeoUpdate) {
   const body = [
     'Dear Joy,',
     '',
-    'The initial conglomerate concept, website, CEO brief, and private source repository are ready. The proposed model is a multi-sector ecosystem with shared revenue loops and demand.',
+    'The initial conglomerate concept, website and decision brief are ready for review. The proposed model is a multi-sector ecosystem with shared revenue loops and demand.',
     'Repository: https://github.com/josazuwa5-dotcom/joy-osazuwa-conglomerate',
     'The site is not publicly deployed.',
     '',
@@ -46,5 +46,5 @@ if (emailCeoUpdate) {
     'The leadership design team'
   ].join('\n');
 
-  emailCeoUpdate.href = `mailto:joyosazuwa@yahoo.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  emailCeoUpdate.href = `mailto:?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 }
