@@ -1,0 +1,42 @@
+name: Weekly milestone check-in
+
+on:
+  schedule:
+    - cron: '0 9 * * 1'
+  workflow_dispatch:
+
+permissions:
+  issues: write
+
+concurrency:
+  group: weekly-milestone-check-in
+  cancel-in-progress: false
+
+jobs:
+  check-in:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Open weekly check-in
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          PLAN_URL: ${{ github.server_url }}/${{ github.repository }}/blob/${{ github.ref_name }}/CEO_BRIEF.md#proposed-milestones
+        run: |
+          week=$(date -u +%G-W%V)
+          title="Conglomerate check-in: $week"
+          existing=$(gh api --paginate "repos/$GH_REPO/issues?state=all&per_page=100" \
+            --jq ".[] | select(.pull_request == null and .title == \"$title\") | .number")
+          if [ -n "$existing" ]; then
+            echo "Check-in already exists: $existing"
+            exit 0
+          fi
+          gh issue create --title "$title" --body-file - <<EOF
+          Review the [proposed milestones and check-in process]($PLAN_URL). Team members and participating agents: comment with the following for each relevant milestone.
+
+          - Progress and evidence since the last check-in:
+          - Next action, owner, and target date:
+          - Blockers, dependencies, and decisions needed from the CEO:
+          - Available measures or assumptions to validate:
+
+          Coordinator (once designated): review responses, update the milestone register and work issues, and escalate decisions to the CEO. Do not mark a gate complete without the decision and supporting evidence.
+          EOF
