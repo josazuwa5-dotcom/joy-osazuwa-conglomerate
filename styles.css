@@ -394,6 +394,7 @@ nav a:hover {
   grid-column: 1 / -1;
 }
 
+.preference-fields input,
 .preference-fields select,
 .preference-fields textarea {
   width: 100%;
@@ -409,6 +410,68 @@ nav a:hover {
   margin: 0;
   color: var(--muted);
   font-size: 0.9rem;
+}
+
+.progress-tracker {
+  margin-bottom: 36px;
+  padding: 22px 24px;
+  background: rgba(8, 15, 26, 0.9);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+}
+
+.progress-tracker > p,
+.progress-card p {
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.progress-tracker form,
+.progress-list {
+  display: grid;
+  gap: 18px;
+}
+
+.progress-tracker form .button {
+  justify-self: start;
+}
+
+.progress-list {
+  margin-top: 20px;
+}
+
+.progress-card {
+  padding: 18px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+}
+
+.progress-card h4 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.progress-card progress {
+  width: 100%;
+  accent-color: var(--accent);
+}
+
+.progress-stages {
+  display: grid;
+  gap: 10px;
+  margin: 16px 0;
+}
+
+.progress-stages label {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.progress-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
 }
 
 .timeline {

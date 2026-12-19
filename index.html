@@ -235,6 +235,35 @@
             <h2>What is ready and what needs a decision</h2>
           </div>
 
+          <div class="progress-tracker">
+            <h3>Project and routine stages</h3>
+            <p>Define stages and mark them complete when you have evidence. Progress is a count of checked stages, not approval or a verified result.</p>
+            <p>Entries stay in this browser on this device. Reset a routine to start its next cycle; previous cycles are not retained.</p>
+            <form id="progressForm">
+              <div class="preference-fields">
+                <label>
+                  Project or routine name
+                  <input id="progressName" maxlength="100" required />
+                </label>
+                <label>
+                  Type
+                  <select id="progressType">
+                    <option value="project">Project</option>
+                    <option value="routine">Routine</option>
+                  </select>
+                </label>
+                <label>
+                  Stages, one per line
+                  <textarea id="progressStages" rows="4" maxlength="2000" required></textarea>
+                </label>
+              </div>
+              <button class="button" type="submit">Add tracker</button>
+            </form>
+            <p id="progressStatus" class="form-status" role="status"></p>
+            <noscript>Enable JavaScript to use the tracker.</noscript>
+            <div id="progressList" class="progress-list"></div>
+          </div>
+
           <div class="timeline">
             <div class="timeline-item">
               <span class="dot"></span>
