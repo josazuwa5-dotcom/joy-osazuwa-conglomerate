@@ -37,6 +37,23 @@ No stakeholder decisions or role preferences have been received yet.
 4. Map the chosen cluster's companies and potential revenue loops.
 5. After direction is confirmed, develop the operating model and assess an appropriate pilot.
 
+## Proposed milestones
+These milestones are proposals, not approved commitments. Dates and workstream leads are to be agreed by the CEO; no appointments are implied. The CEO is the decision owner for each gate.
+
+| Milestone | Status and dependency | Completion gate |
+| --- | --- | --- |
+| 1. Direction and scope | Awaiting CEO direction | Record the growth priority and first cluster to explore. |
+| 2. Leadership and governance | Awaiting preferences and CEO decisions | Record role preferences, decision rights, and the CEO's chosen workstream leads. |
+| 3. Cluster feasibility | Blocked by milestone 1 | Map proposed entities and revenue loops; document assumptions, customer demand, costs, and risks for review. |
+| 4. Pilot decision | Blocked by milestones 2 and 3 | Prepare an operating model, budget, measures, and a go/no-go recommendation for CEO approval. |
+
+The CEO sets priorities and approves gates. Proposed workstreams are strategy, operations, finance, growth, risk/partnerships, and project delivery; leads remain unassigned until the CEO decides. A project coordinator, once designated, maintains the milestone register and breaks approved work into GitHub issues with an owner, target date, dependency, and evidence of completion. Review the register weekly; only mark a gate complete after its decision and evidence are recorded.
+
+## Check-in cadence
+The weekly GitHub Actions workflow creates a check-in issue for the team and any participating agents to report milestone progress, evidence, next actions, blockers, and decisions needed. A designated coordinator should review the issue, update the register and work issues, and escalate decisions to the CEO. Track baseline and changes in customer demand, projected costs, and validated opportunities where evidence is available; do not treat projections as results.
+
+The workflow runs on the repository's default branch after it is merged and can also be started manually. It requires Actions to be enabled and permission for its token to create issues. It creates a prompt, not an autonomous agent session, and does not assign roles, make decisions, or update milestone status. Until someone is designated, follow-up remains unassigned.
+
 ## Suggested message to the CEO
 Dear Joy,
 
