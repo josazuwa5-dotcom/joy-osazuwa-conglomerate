@@ -1,52 +1,57 @@
-# Joy Osazuwa Conglomerate — CEO Brief
+# Joy Osazuwa Conglomerate — Decision Brief
 
-## CEO
-- Joy Osazuwa
-- Email: joyosazuwa@yahoo.com
-- Position: Chief Executive Officer
+**Working title only. Concept stage.** This is a proposed multi-sector business ecosystem, not a registered corporate structure or operating business. No appointments, titles, spending, purchases, contracts, customers, quotes, revenue or pilot results are confirmed. Joy retains final direction.
 
-## C-suite stakeholders and contact emails
-- Joel Osazuwa — joel.osazuwa@yahoo.com
-- Pearl Osazuwa — pearlosazuwa@gmail.com
-- Praiselove — praisellove@yahoo.com
-- Gideon Ojala — gideonoajala@gmail.com
-- Joseph Osazuwa — josephosazuwa@gmail.com
+## Working principle
+**Shared capital, shared demand.** The concept is to explore complementary companies that may share demand, distribution, customers, data and capabilities. Internal trade and capital retention are hypotheses to validate, not established results.
 
-## C-suite role preferences
-No preferences have been received yet. Each member is invited to choose a role area that fits their strengths and share relevant experience. Suggested role areas include operations, finance, strategy, brand and growth, risk/compliance/partnerships, and projects/infrastructure/execution. These are options, not assignments.
+## People
+- Joy Osazuwa — final direction and approval
+- Joel Osazuwa — leadership candidate; role preference not confirmed
+- Pearl Osazuwa — leadership candidate; role preference not confirmed
+- Praiselove — leadership candidate; role preference not confirmed
+- Gideon Ojala — leadership candidate; role preference not confirmed
+- Joseph Osazuwa — leadership candidate; role preference not confirmed
 
-## Current status and achievements
-- The concept has been framed as a multi-sector ecosystem, not a loose collection of disconnected business ideas.
-- Core business loops were modeled based on examples from logistics, healthcare, agriculture, aviation, media, and clean-energy systems.
-- A working principle has been proposed: shared capital, shared demand, and mutually reinforcing companies.
-- A proposed direction is to keep revenue circulating within the network and develop mutually reinforcing business units; stakeholder confirmation is pending.
-- C-suite members are invited to share role preferences. No preferences or appointments have been confirmed.
+[Question for Joy: should these five candidates remain the complete candidate list?] No role preferences are confirmed and no appointments or titles are approved. Contact details are shared privately and are not published in this brief.
 
-## Current proposals (not stakeholder decisions)
-1. Structure the concept as an integrated ecosystem rather than unrelated businesses.
-2. Explore capital retention and cross-business support as potential priorities.
-3. Focus on complementary industries and recurring customer loops.
-4. Let C-suite members indicate role preferences based on their strengths; the CEO makes final assignments.
+## Proposed portfolio — not approved
+1. Food, wellness and agriculture
+2. Logistics and mobility
+3. Hospitality and property
+4. Retail and commercial services
+5. Energy and circular industry
+6. Digital commerce and media
 
-No stakeholder decisions or role preferences have been received yet.
+The long-term portfolio is not a launch sequence. Validate one commercial loop before attempting multiple sectors.
 
-## Immediate next steps
-1. CEO to choose the initial priority: profit capture, ecosystem value, or balanced growth.
-2. CEO to identify the first business cluster to explore.
-3. Each C-suite member to submit a preferred role area and relevant strengths.
-4. Map the chosen cluster's companies and potential revenue loops.
-5. After direction is confirmed, develop the operating model and assess an appropriate pilot.
+## Guardrailed first test
+Before buying anything: **one restaurant, one grower quote, and one delivery quote.** A $0 spending limit is acceptable.
+1. Discover one restaurant's actual need before pitching.
+2. Obtain one written grower quote for that exact product, quantity, quality and timing.
+3. Obtain one written delivery quote for the same grower-to-restaurant movement.
+4. Compare all-in costs and terms; mark unknowns instead of guessing.
+5. Record whether the restaurant would consider a trial and on what conditions.
+6. Joy reviews all evidence and decides whether to stop, revise, or authorize development of a pilot plan.
 
-## Suggested message to the CEO
-Dear Joy,
+No purchase, inventory, pilot, budget, contract or commitment is approved.
 
-The initial concept, website, CEO brief, and private source repository are ready: https://github.com/josazuwa5-dotcom/joy-osazuwa-conglomerate. The site is not publicly deployed. The proposed model is a multi-sector ecosystem with shared revenue loops and demand. No stakeholder preferences or decisions have been received yet, and no roles are assigned. Please advise whether to prioritize profit capture, ecosystem value, or balanced growth; which business cluster to explore first; and any changes you want to the proposed operating model. C-suite members are invited to send you their preferred role areas and strengths.
+## Other opportunity raised in project discussions
+A separate conversation considered Amazon Kindle Direct Publishing as a possible Canadian digital-publishing channel. It may fit under digital commerce, but should remain a separate optional experiment until Joy decides whether to include it. See GAME_PLAN.md.
 
-Thank you,
-The leadership design team
+## Decisions for Joy
+- [Question for Joy: first city / operating geography?]
+- [Question for Joy: first restaurant/customer or type to approach?]
+- [Question for Joy: task leads for restaurant discovery, grower quote and delivery quote?]
+- [Question for Joy: spending limit — $0 or another amount?]
+- [Question for Joy: priority — profit capture, ecosystem value or balanced growth?]
+- [Question for Joy: first cluster to validate?]
+- [Question for Joy: kickoff date and time?]
+- [Question for Joy: repository privacy — stay public, make private, or clean history / create a fresh repository?]
+- [Question for Joy: include KDP as a separate optional experiment, include it in digital commerce, or exclude it?]
 
-## Recommended working title for the umbrella business
-Joy Osazuwa Conglomerate
+## Repository and privacy
+The repository is currently public. The previous live CEO brief contained personal email addresses. This proposed update removes them from the current file, but does not remove copies from earlier Git history or third-party archives. Joy's privacy decision is still required.
 
-## Recommended strategic direction for the first phase
-Build a cluster-led portfolio of mutually reinforcing companies across food, logistics, hospitality, retail, energy, and digital commerce.
+## Decision rule
+Separate facts, proposals, hypotheses and decisions. Proven general methods are not proof that this conglomerate's model works. No individual is assigned a role until Joy confirms appointments. No experiment proceeds without an owner, metric, time window, budget cap and stop rule.
