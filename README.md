@@ -51,6 +51,7 @@ Amazon Kindle Direct Publishing (KDP) was raised as a possible digital-commerce 
 |---|---|
 | [CEO_BRIEF.md](CEO_BRIEF.md) | Concept status, leadership candidates, open decisions and next steps |
 | [GAME_PLAN.md](GAME_PLAN.md) | Strategy, validation sequence, KDP option and stage gates |
+| [RESEARCH_DEVELOPMENT_METHODS.md](RESEARCH_DEVELOPMENT_METHODS.md) | Research-backed land, resource, service-company, franchise, acquisition and partnership methods; combined roadmap and risk controls |
 | [WORKFLOW.md](WORKFLOW.md) | Proposed governance and operating workflow |
 | [PILOT_KICKOFF.md](PILOT_KICKOFF.md) | Information-gathering kickoff proposal; not pilot authorization |
 | [MILESTONES.md](MILESTONES.md) | Evidence-based milestone checklist for stages 0–5 |
@@ -84,6 +85,6 @@ Joy must decide whether the repository should remain public, become private, or 
 
 ## Current GitHub status
 
-This README update is being prepared on branch `readme-reconciliation-update` for review. It has not been merged into `main`. The previously documented Pull Request #4 and its branch could not be confirmed as the active source branch during this update, so this change is being isolated in a fresh branch rather than written directly to `main`.
+The research update is being prepared on branch `strategy-research-methods` for review. It has not been merged into `main`.
 
-Commercial validation has not started. The next priorities are Joy's review of the strategy and open decisions, a repository privacy decision, and complete website/accessibility checks before any merge.
+Commercial validation has not started. The research addition distinguishes general business methods from project-specific hypotheses and does not authorize spending, land acquisition, incorporation, franchise purchase, acquisition or launch. The next priorities are Joy's review of the research and open decisions, a repository privacy decision, and complete website/accessibility checks before any merge.
