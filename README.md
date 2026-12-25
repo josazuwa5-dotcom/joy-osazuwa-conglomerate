@@ -52,6 +52,7 @@ Amazon Kindle Direct Publishing (KDP) was raised as a possible digital-commerce 
 | [CEO_BRIEF.md](CEO_BRIEF.md) | Concept status, leadership candidates, open decisions and next steps |
 | [GAME_PLAN.md](GAME_PLAN.md) | Strategy, validation sequence, KDP option and stage gates |
 | [RESEARCH_DEVELOPMENT_METHODS.md](RESEARCH_DEVELOPMENT_METHODS.md) | Research-backed land, resource, service-company, franchise, acquisition and partnership methods; combined roadmap and risk controls |
+| [research/MULTIPLE_INTERCONNECTED_GATEWAYS.md](research/MULTIPLE_INTERCONNECTED_GATEWAYS.md) | Multi-entry gateway strategy spanning customers, assets, services, supply, logistics, commerce, publishing, technology, partnerships and capital |
 | [WORKFLOW.md](WORKFLOW.md) | Proposed governance and operating workflow |
 | [PILOT_KICKOFF.md](PILOT_KICKOFF.md) | Information-gathering kickoff proposal; not pilot authorization |
 | [MILESTONES.md](MILESTONES.md) | Evidence-based milestone checklist for stages 0–5 |
