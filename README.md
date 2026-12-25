@@ -77,6 +77,8 @@ A syntax check alone does not establish that the website has passed full HTML, r
 
 The website's email-draft controls prepare drafts in the visitor's default email application. They do not send messages or store submissions. No personal email address should be embedded in public-facing files.
 
+The progress section lets visitors define projects or routines with one or more stages. It shows the number and percentage of stages checked; a completed routine can be reset for its next cycle, without retaining past cycles. Entries are stored only in the current browser on the current device and may be lost if browser data is cleared. If storage is unavailable, changes last only until the page is closed or reloaded. Do not enter sensitive information. Checks are self-reported, not proof of completion or approval; record evidence and decisions in the appropriate register.
+
 ## Privacy and Git history
 
 The repository's current-file cleanup does not establish that personal information is absent from its full Git history. Earlier commits may retain personal email addresses or other information; current-file edits do not remove historical commits, forks, caches or third-party copies.
