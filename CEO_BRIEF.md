@@ -23,7 +23,7 @@
 5. Energy and circular industry
 6. Digital commerce and media
 
-The long-term portfolio is not a launch sequence. Validate one commercial loop before attempting multiple sectors.
+The portfolio should be designed around multiple interconnected gateways, not one single entry point or one permanent first gateway. Gateways may include customer problems, land and property, services, supply and production, logistics, retail and distribution, publishing and intellectual property, digital platforms, franchises and licensing, partnerships and acquisitions, institutional sales, and capital. Each gateway can originate opportunities independently and connect to others when the commercial case is proven. A gateway is not automatically a separate legal entity. The long-term portfolio is not a simultaneous launch sequence: validate several opportunities through low-cost discovery, prove standalone economics, then build and measure connections. See [research/MULTIPLE_INTERCONNECTED_GATEWAYS.md](research/MULTIPLE_INTERCONNECTED_GATEWAYS.md).
 
 ## Guardrailed first test
 Before buying anything: **one restaurant, one grower quote, and one delivery quote.** A $0 spending limit is acceptable.
