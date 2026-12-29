@@ -87,6 +87,6 @@ Joy must decide whether the repository should remain public, become private, or 
 
 ## Current GitHub status
 
-The research update is being prepared on branch `strategy-research-methods` for review. It has not been merged into `main`.
+The video research note is committed on branch `video-research-asset-ownership` for review. It has not been merged into `main`. See [research/VIDEO_RESEARCH_ASSET_OWNERSHIP.md](research/VIDEO_RESEARCH_ASSET_OWNERSHIP.md) for the two supplied Shorts, extraction limits, Canadian/Ontario legal-source review and staged decision framework.
 
 Commercial validation has not started. The research addition distinguishes general business methods from project-specific hypotheses and does not authorize spending, land acquisition, incorporation, franchise purchase, acquisition or launch. The next priorities are Joy's review of the research and open decisions, a repository privacy decision, and complete website/accessibility checks before any merge.
