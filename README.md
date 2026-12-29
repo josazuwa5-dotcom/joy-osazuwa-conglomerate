@@ -60,6 +60,7 @@ Amazon Kindle Direct Publishing (KDP) was raised as a possible digital-commerce 
 | [research/FAMILY_OPPORTUNITY_MORTGAGE_CANADA.md](research/FAMILY_OPPORTUNITY_MORTGAGE_CANADA.md) | US Fannie Mae family-occupancy exception compared with CMHC parent-child rent-free occupancy and Canadian family-housing/property-service opportunities |
 | [research/PROPERTY_OFFER_STRATEGY_AND_DUE_DILIGENCE.md](research/PROPERTY_OFFER_STRATEGY_AND_DUE_DILIGENCE.md) | Evidence-based offer pricing, comparable sales, all-in affordability, Ontario conditions, inspections and acquisition approval gates |
 | [research/OWNER_OCCUPIED_VS_INCOME_PROPERTY_CANADA.md](research/OWNER_OCCUPIED_VS_INCOME_PROPERTY_CANADA.md) | Canadian owner-occupied vs rental property economics, lender treatment of rent, cash-flow model, Ontario landlord duties and acquisition gates |
+| [research/EARNED_INCOME_CREDIT_AND_CANADIAN_FAMILY_BENEFITS.md](research/EARNED_INCOME_CREDIT_AND_CANADIAN_FAMILY_BENEFITS.md) | US EITC eligibility contrasted with Canadian CWB and CCB, tax-year thresholds, household financial literacy and privacy safeguards |
 | [WORKFLOW.md](WORKFLOW.md) | Proposed governance and operating workflow |
 | [PILOT_KICKOFF.md](PILOT_KICKOFF.md) | Information-gathering kickoff proposal; not pilot authorization |
 | [MILESTONES.md](MILESTONES.md) | Evidence-based milestone checklist for stages 0–5 |
