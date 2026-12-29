@@ -57,6 +57,7 @@ Amazon Kindle Direct Publishing (KDP) was raised as a possible digital-commerce 
 | [research/ESSENTIAL_MATERIALS_RESOURCE_CONTROL.md](research/ESSENTIAL_MATERIALS_RESOURCE_CONTROL.md) | Research on aggregates, permitted reserves, local supply economics, infrastructure demand and low-capital entry points |
 | [research/MORTGAGE_INTEREST_AND_ASSET_FINANCING.md](research/MORTGAGE_INTEREST_AND_ASSET_FINANCING.md) | Canadian mortgage amortization, lifetime interest, renewal and prepayment risk, plus asset-financing controls |
 | [research/BUY_BORROW_DIE_CANADIAN_TAX_AND_CAPITAL_STRATEGY.md](research/BUY_BORROW_DIE_CANADIAN_TAX_AND_CAPITAL_STRATEGY.md) | Buy-borrow-die explained against Canadian deemed-disposition and interest-deductibility rules, with asset-backed liquidity risks and governance tests |
+| [research/FAMILY_OPPORTUNITY_MORTGAGE_CANADA.md](research/FAMILY_OPPORTUNITY_MORTGAGE_CANADA.md) | US Fannie Mae family-occupancy exception compared with CMHC parent-child rent-free occupancy and Canadian family-housing/property-service opportunities |
 | [WORKFLOW.md](WORKFLOW.md) | Proposed governance and operating workflow |
 | [PILOT_KICKOFF.md](PILOT_KICKOFF.md) | Information-gathering kickoff proposal; not pilot authorization |
 | [MILESTONES.md](MILESTONES.md) | Evidence-based milestone checklist for stages 0–5 |
