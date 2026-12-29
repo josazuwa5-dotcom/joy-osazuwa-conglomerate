@@ -59,6 +59,7 @@ Amazon Kindle Direct Publishing (KDP) was raised as a possible digital-commerce 
 | [MILESTONES.md](MILESTONES.md) | Evidence-based milestone checklist for stages 0–5 |
 | [ISSUES.md](ISSUES.md) | Working issue register; not GitHub issue objects |
 | [PROVEN_AND_EXPERIMENTAL.md](PROVEN_AND_EXPERIMENTAL.md) | General methods versus unproven project hypotheses |
+| [research/GENERATIONAL_WEALTH_INSURANCE_ESTATE_RESEARCH.md](research/GENERATIONAL_WEALTH_INSURANCE_ESTATE_RESEARCH.md) | Canadian research on term/permanent life insurance, beneficiaries, minors, wills, trusts, corporate-owned coverage, CDA and business succession |
 | [index.html](index.html) | Static concept website |
 | [styles.css](styles.css) | Responsive website styling |
 | [script.js](script.js) | Website interactions and unaddressed email-draft behaviour |
