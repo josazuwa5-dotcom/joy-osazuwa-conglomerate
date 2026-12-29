@@ -65,7 +65,7 @@ Amazon Kindle Direct Publishing (KDP) was raised as a possible digital-commerce 
 
 The milestone and issue files are Markdown tracking registers. They are not GitHub Milestone or GitHub Issue objects unless separately created in GitHub.
 
-## Preview and checks
+| [research/FAMILY_HOUSING_PROPERTY_STRATEGY.md](research/FAMILY_HOUSING_PROPERTY_STRATEGY.md) | Fannie Mae family occupancy rule, Canadian CMHC comparison and multigenerational housing diligence |\n\n## Preview and checks
 
 Open `index.html` in a browser or serve this directory with a static HTTP server. No build step or external runtime dependency is currently defined.
 
