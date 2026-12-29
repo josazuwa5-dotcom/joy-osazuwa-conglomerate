@@ -65,7 +65,7 @@ Amazon Kindle Direct Publishing (KDP) was raised as a possible digital-commerce 
 
 The milestone and issue files are Markdown tracking registers. They are not GitHub Milestone or GitHub Issue objects unless separately created in GitHub.
 
-## Preview and checks
+| [research/PROBLEM_SOLVING_RISK_MANAGEMENT.md](research/PROBLEM_SOLVING_RISK_MANAGEMENT.md) | Problem definition, Murphy's Law as contingency planning, risk registers and a repeatable group problem-solving cycle |\n\n## Preview and checks
 
 Open `index.html` in a browser or serve this directory with a static HTTP server. No build step or external runtime dependency is currently defined.
 
